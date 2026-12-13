@@ -8,9 +8,9 @@ const b = await chromium.launch({
 const p = await b.newPage({
   permissions: ["clipboard-read", "clipboard-write"],
 });
-p.setDefaultTimeout(3000);
+p.setDefaultTimeout(12000);
 p.on("pageerror", console.error);
-const url = "http://localhost:3000/";
+const url = process.env.TEST_URL || "http://localhost:3000/";
 await p.goto(url);
 await p.waitForSelector("article");
 for (const width of [1366, 768, 375, 320]) {

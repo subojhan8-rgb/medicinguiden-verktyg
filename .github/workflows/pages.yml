@@ -32,3 +32,7 @@ jobs:
           path: dist
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Kontrollera offentlig sida i ny webbläsare
+        env:
+          TEST_URL: ${{ steps.deploy.outputs.page_url }}
+        run: CHROME=$(which google-chrome) node check.mjs
