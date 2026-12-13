@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 concurrency:
@@ -30,6 +31,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      - name: Vänta tills Pages-paketet är tillgängligt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '.artifacts[].name' | grep -qx github-pages; then
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1
       - id: deploy
         uses: actions/deploy-pages@v4
       - name: Kontrollera offentlig sida i ny webbläsare
