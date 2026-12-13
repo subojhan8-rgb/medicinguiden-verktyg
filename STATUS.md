@@ -1,9 +1,11 @@
 # Verktyg per specialitet
 
+Kryss anger en egen utbildningssida, inte medicinskt godkännande. Tom ruta utan kommentar betyder att implementation, rättighetskontroll och verifiering återstår. Alla sidor saknar oberoende granskning. Se även [README](README.md).
+
 
 ## Kardiologi
 
-- [ ] CHA₂DS₂-VASc
+- [x] CHA₂DS₂-VASc
 - [ ] CHA₂DS₂-VA
 - [ ] HAS-BLED
 - [ ] HEART Score
@@ -16,11 +18,11 @@
 - [ ] Duke-kriterier för endokardit
 - [ ] HFA-PEFF
 - [ ] H₂FPEF
-- [ ] QTc enligt Bazett
-- [ ] QTc enligt Fridericia
-- [ ] QTc enligt Framingham
+- [x] QTc enligt Bazett
+- [x] QTc enligt Fridericia
+- [x] QTc enligt Framingham
 - [ ] MAP – medelartärtryck
-- [ ] Shock Index
+- [x] Shock Index
 - [ ] SCORE2
 - [ ] SCORE2-OP
 - [ ] Kriterier för akut perikardit
@@ -29,12 +31,12 @@
 
 ## Lungmedicin och tromboembolism
 
-- [ ] CURB-65
-- [ ] CRB-65
+- [x] CURB-65
+- [x] CRB-65
 - [ ] DS-CRB65
 - [ ] Pneumonia Severity Index (PSI)
-- [ ] Wells Score för lungemboli
-- [ ] Wells Score för DVT
+- [ ] Wells Score för lungemboli — lokalt utkast, ej publicerat
+- [ ] Wells Score för DVT — lokalt utkast, ej publicerat
 - [ ] Revised Geneva Score
 - [ ] PERC Rule
 - [ ] YEARS-algoritmen
@@ -54,11 +56,11 @@
 
 - [ ] NEWS2
 - [ ] SOFA
-- [ ] qSOFA
+- [x] qSOFA
 - [ ] SIRS
 - [ ] Sepsis-3
 - [ ] APACHE II
-- [ ] Glasgow Coma Scale
+- [x] Glasgow Coma Scale
 - [ ] RLS-85
 - [ ] AVPU
 - [ ] MEWS
@@ -78,8 +80,8 @@
 - [ ] Maddrey's Discriminant Function
 - [ ] Lille Score
 - [ ] Glasgow Alcoholic Hepatitis Score
-- [ ] FIB-4
-- [ ] APRI Score
+- [x] FIB-4
+- [x] APRI Score
 - [ ] SAAG
 - [ ] Glasgow-Blatchford Score
 - [ ] Rockall Score
@@ -101,47 +103,47 @@
 
 ## Njurmedicin och elektrolyter
 
-- [ ] eGFR enligt CKD-EPI
+- [x] eGFR enligt CKD-EPI
 - [ ] Lund–Malmö reviderad
 - [ ] Cockcroft-Gault
 - [ ] Kreatininclearance
-- [ ] KDIGO-kriterier för akut njurskada
-- [ ] Stadieindelning av kronisk njursjukdom
+- [ ] KDIGO-kriterier för akut njurskada — lokalt utkast, ej publicerat (NICE, ej KDIGO)
+- [x] Stadieindelning av kronisk njursjukdom (G- och A-kategori)
 - [ ] FENa
 - [ ] FEUrea
-- [ ] Anjongap
-- [ ] Albuminkorrigerat anjongap
+- [x] Anjongap
+- [x] Albuminkorrigerat anjongap
 - [ ] Korrigerat natrium vid hyperglykemi
 - [ ] Beräknad plasmaosmolalitet
 - [ ] Osmolalitetsgap
 - [ ] Fritt vattenunderskott
 - [ ] Adrogué–Madias-formeln
 - [ ] Korrigerat kalcium
-- [ ] Proteinuri- och albuminuriklassifikation
+- [x] Proteinuri- och albuminuriklassifikation (endast albuminuri)
 
 ## Blodgas och syra–bas
 
-- [ ] Interaktiv arteriell blodgastolkning
-- [ ] Metabol acidos
-- [ ] Metabol alkalos
-- [ ] Respiratorisk acidos
-- [ ] Respiratorisk alkalos
-- [ ] Winter's formel
-- [ ] Förväntad respiratorisk kompensation
-- [ ] Förväntad metabol kompensation
-- [ ] Delta Gap
+- [x] Interaktiv arteriell blodgastolkning (begränsad stegvis analys)
+- [x] Metabol acidos
+- [x] Metabol alkalos
+- [x] Respiratorisk acidos
+- [x] Respiratorisk alkalos
+- [x] Winter's formel
+- [ ] Förväntad respiratorisk kompensation — ingår helt eller delvis på annan sida
+- [ ] Förväntad metabol kompensation — ingår helt eller delvis på annan sida
+- [x] Delta Gap
 - [ ] Delta Ratio
-- [ ] Blandade syra–basrubbningar
+- [ ] Blandade syra–basrubbningar — ingår helt eller delvis på annan sida
 
 ## Endokrinologi och diabetes
 
-- [ ] Diagnostiska kriterier för diabetes
+- [ ] Diagnostiska kriterier för diabetes — lokalt utkast, ej publicerat
 - [ ] DKA-kriterier
 - [ ] HHS-kriterier
 - [ ] Effektiv osmolalitet
-- [ ] HbA1c-konvertering
+- [x] HbA1c-konvertering (IFCC till NGSP)
 - [ ] HOMA-IR
-- [ ] BMI
+- [x] BMI
 - [ ] Ideal kroppsvikt
 - [ ] Justerad kroppsvikt
 - [ ] BSA
@@ -161,16 +163,16 @@
 - [ ] NEXUS
 - [ ] Canadian C-Spine Rule
 - [ ] Ottawa SAH Rule
-- [ ] CHA₂DS₂-VASc vid strokerisk
-- [ ] Kriterier för migrän
-- [ ] Kriterier för spänningshuvudvärk
-- [ ] Kriterier för klusterhuvudvärk
+- [ ] CHA₂DS₂-VASc vid strokerisk — ingår helt eller delvis på annan sida
+- [x] Kriterier för migrän (utan aura)
+- [x] Kriterier för spänningshuvudvärk (sporadisk episodisk)
+- [x] Kriterier för klusterhuvudvärk
 
 ## Infektionsmedicin
 
-- [ ] Centor-kriterier
+- [ ] Centor-kriterier — lokalt utkast, ej publicerat
 - [ ] McIsaac Score
-- [ ] FeverPAIN
+- [x] FeverPAIN
 - [ ] Duke-ISCVID-kriterier
 - [ ] Kriterier för bakteriell meningit
 - [ ] Kriterier för toxisk chock
@@ -248,7 +250,7 @@
 - [ ] MNA
 - [ ] Barthel Index
 - [ ] Katz ADL
-- [ ] Riskbedömning för refeeding syndrome
+- [ ] Riskbedömning för refeeding syndrome — lokalt utkast, ej publicerat
 - [ ] Fallriskbedömning
 - [ ] Trycksårsrisk
 
@@ -260,7 +262,7 @@
 - [ ] Apgar Score
 - [ ] Preeklampsikriterier
 - [ ] HELLP-kriterier
-- [ ] Kriterier för graviditetsdiabetes
+- [ ] Kriterier för graviditetsdiabetes — lokalt utkast, ej publicerat
 - [ ] Pregnancy-Adapted YEARS
 
 ## Pediatrik
@@ -270,7 +272,11 @@
 - [ ] PECARN
 - [ ] Westley Croup Score
 - [ ] Pediatric Appendicitis Score
-- [ ] Vätskebehov enligt Holliday-Segar
+- [x] Vätskebehov enligt Holliday-Segar
 - [ ] Schwartz-formeln
 - [ ] Tillväxtbedömning
 - [ ] Pediatrisk dehydrering
+
+## Tillägg
+
+- [x] QTc enligt Hodges
